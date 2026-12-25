@@ -1,0 +1,27 @@
+# .NET build artifacts
+bin/
+obj/
+*.user
+*.suo
+*.cache
+TestResults/
+coverage/
+
+# Environment & secrets
+.env
+*.local.json
+secrets.json
+
+# Azurite local storage data
+__azurite_db_*.json
+__blobstorage__/
+__queuestorage__/
+__tablestorage__/
+azurite-data/
+
+# IDEs / OS
+.vs/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
